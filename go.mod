@@ -1,6 +1,7 @@
 module go.dtapp.net/taobao
 
 go 1.21
+toolchain go1.22.1
 
 require (
 	go.dtapp.net/gojson v1.0.2
@@ -67,7 +68,7 @@ require (
 	golang.org/x/sys v0.15.0 // indirect
 	golang.org/x/text v0.14.0 // indirect
 	golang.org/x/tools v0.16.1 // indirect
-	google.golang.org/protobuf v1.31.0 // indirect
+	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	gorm.io/datatypes v1.2.0 // indirect
 	gorm.io/driver/mysql v1.5.2 // indirect
